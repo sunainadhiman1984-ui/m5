@@ -1,0 +1,16 @@
+<body>
+    <h2> this is one of my faverouite song</h2>
+    <audio controls autoplay>
+             <source src="namemp.mp3"audio/mpeg">
+             your browser dose not support the audio tag
+    </audio>
+     <p>this is my fav vidio</p>
+     <vidio width="400"   height="300" controls autoplay poster="image.jpg" loop>
+        <source src="demo.mp4">
+        your browser does not support this vidio tag
+     </vidio>
+
+
+
+     </body>
+     </html>
